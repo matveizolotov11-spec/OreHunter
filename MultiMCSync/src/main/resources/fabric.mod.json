@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "multimcsync",
+  "version": "${version}",
+  "name": "MultiMCSync",
+  "description": "Local input synchronization between manually launched Minecraft clients.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.multimcsync.MultiMCSyncClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
